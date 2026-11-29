@@ -1,0 +1,4 @@
+/build/
+/weights/*.pth
+__pycache__/
+*.pyc
